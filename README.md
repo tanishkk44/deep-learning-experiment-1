@@ -1,144 +1,171 @@
-Deep Learning Lab Experiments
+# Deep Learning Lab Experiments
 
-📌 Project Overview
+## 📌 Project Overview
+
 This repository contains five practical implementations of Artificial Neural Networks (ANN) using Python and TensorFlow/Keras. These experiments demonstrate the applications of ANN in classification, regression, and hyperparameter optimization.
 
-🎯 Objectives
-Understand the working of Artificial Neural Networks.
-Implement ANN models using TensorFlow and Keras.
-Perform classification and regression tasks.
-Understand activation functions and backpropagation.
-Evaluate model performance using different evaluation metrics.
-Study the effect of hidden layers and hyperparameters.
-🧪 Experiments List
-Experiment	Title	Dataset	Task
-1	Handwritten Digit Recognition	MNIST	Classification
-2	Email Spam Classification	SMS Spam Collection	Binary Classification
-3	House Price Prediction	California Housing	Regression
-4	Multiclass Flower Classification	Iris	Multiclass Classification
-5	Effect of Hidden Layers and Hyperparameters	Breast Cancer Wisconsin	Binary Classification
-📚 Experiment Details
-Experiment 1: Handwritten Digit Recognition Using ANN
-Aim: To develop an ANN model to recognize handwritten digits from 0 to 9.
+## 🎯 Objectives
 
-Dataset: MNIST Dataset
+- Understand the working of Artificial Neural Networks.
+- Implement ANN models using TensorFlow and Keras.
+- Perform classification and regression tasks.
+- Understand activation functions and backpropagation.
+- Evaluate model performance using different evaluation metrics.
+- Study the effect of hidden layers and hyperparameters.
 
-Concepts:
+## 🧪 Experiments List
 
-Input, hidden and output layers
-ReLU and Softmax activation functions
-Backpropagation
-Adam optimizer
-Expected Output:
+| Experiment | Title | Dataset | Task |
+|---|---|---|---|
+| 1 | Handwritten Digit Recognition | MNIST | Classification |
+| 2 | Email Spam Classification | SMS Spam Collection | Binary Classification |
+| 3 | House Price Prediction | California Housing | Regression |
+| 4 | Multiclass Flower Classification | Iris | Multiclass Classification |
+| 5 | Effect of Hidden Layers and Hyperparameters | Breast Cancer Wisconsin | Binary Classification |
 
-Predicted handwritten digits
-Classification accuracy
-Experiment 2: Email Spam Classification Using ANN
-Aim: To classify SMS messages as spam or non-spam.
+## 📚 Experiment Details
 
-Dataset: SMS Spam Collection
+### Experiment 1: Handwritten Digit Recognition Using ANN
 
-Concepts:
+*Aim:* To develop an ANN model to recognize handwritten digits from 0 to 9.
 
-Text preprocessing
-TF-IDF feature extraction
-ANN classification
-Sigmoid activation
-Dropout
-Expected Output:
+*Dataset:* MNIST Dataset
 
-Spam or non-spam prediction
-Confusion matrix
-Accuracy, precision and recall
-Experiment 3: House Price Prediction Using ANN
-Aim: To predict house prices based on different input features.
+*Concepts:*
+- Input, hidden and output layers
+- ReLU and Softmax activation functions
+- Backpropagation
+- Adam optimizer
 
-Dataset: California Housing Dataset
+*Expected Output:*
+- Predicted handwritten digits
+- Classification accuracy
 
-Concepts:
+### Experiment 2: Email Spam Classification Using ANN
 
-ANN regression
-Linear activation
-Mean Squared Error (MSE)
-Adam optimizer
-Feature scaling
-Expected Output:
+*Aim:* To classify SMS messages as spam or non-spam.
 
-Predicted house prices
-Actual vs predicted price comparison
-MAE and RMSE
-Experiment 4: Multiclass Flower Classification Using ANN
-Aim: To classify flowers into three different species.
+*Dataset:* SMS Spam Collection
 
-Dataset: Iris Dataset
+*Concepts:*
+- Text preprocessing
+- TF-IDF feature extraction
+- ANN classification
+- Sigmoid activation
+- Dropout
 
-Concepts:
+*Expected Output:*
+- Spam or non-spam prediction
+- Confusion matrix
+- Accuracy, precision and recall
 
-Multiclass classification
-Softmax activation
-Categorical cross-entropy
-One-hot encoding
-ReLU activation
-Expected Output:
+### Experiment 3: House Price Prediction Using ANN
 
-Predicted flower species
-Classification accuracy
-Confusion matrix
-Experiment 5: Effect of Hidden Layers and Hyperparameters on ANN Performance
-Aim: To study how different ANN architectures and hyperparameters affect model performance.
+*Aim:* To predict house prices based on different input features.
 
-Dataset: Breast Cancer Wisconsin Dataset
+*Dataset:* California Housing Dataset
 
-Concepts:
+*Concepts:*
+- ANN regression
+- Linear activation
+- Mean Squared Error (MSE)
+- Adam optimizer
+- Feature scaling
 
-Number of hidden layers
-Number of neurons
-Learning rate
-Batch size
-Epochs
-Dropout
-Overfitting and underfitting
-Expected Output:
+*Expected Output:*
+- Predicted house prices
+- Actual vs predicted price comparison
+- MAE and RMSE
 
-Comparison of ANN configurations
-Training and validation accuracy curves
-Training and validation loss curves
-Model performance comparison
-🛠️ Technologies Used
-Python
-Google Colab
-TensorFlow
-Keras
-NumPy
-Pandas
-Matplotlib
-Scikit-learn
-⚙️ Installation
+### Experiment 4: Multiclass Flower Classification Using ANN
+
+*Aim:* To classify flowers into three different species.
+
+*Dataset:* Iris Dataset
+
+*Concepts:*
+- Multiclass classification
+- Softmax activation
+- Categorical cross-entropy
+- One-hot encoding
+- ReLU activation
+
+*Expected Output:*
+- Predicted flower species
+- Classification accuracy
+- Confusion matrix
+
+### Experiment 5: Effect of Hidden Layers and Hyperparameters on ANN Performance
+
+*Aim:* To study how different ANN architectures and hyperparameters affect model performance.
+
+*Dataset:* Breast Cancer Wisconsin Dataset
+
+*Concepts:*
+- Number of hidden layers
+- Number of neurons
+- Learning rate
+- Batch size
+- Epochs
+- Dropout
+- Overfitting and underfitting
+
+*Expected Output:*
+- Comparison of ANN configurations
+- Training and validation accuracy curves
+- Training and validation loss curves
+- Model performance comparison
+
+## 🛠️ Technologies Used
+
+- Python
+- Google Colab
+- TensorFlow
+- Keras
+- NumPy
+- Pandas
+- Matplotlib
+- Scikit-learn
+
+## ⚙️ Installation
+
 Install the required Python libraries:
 
+bash
 pip install tensorflow numpy pandas matplotlib scikit-learn
-▶️ How to Run
-Clone this repository:
+
+
+## ▶️ How to Run
+
+1. Clone this repository:
+
+bash
 git clone YOUR_GITHUB_REPOSITORY_LINK
-Open Google Colab.
 
-Upload or open the experiment notebook (.ipynb).
 
-Run all cells sequentially.
+2. Open Google Colab.
 
-Observe the model predictions, evaluation metrics and graphs.
+3. Upload or open the experiment notebook (.ipynb).
 
-📊 Evaluation Metrics
+4. Run all cells sequentially.
+
+5. Observe the model predictions, evaluation metrics and graphs.
+
+## 📊 Evaluation Metrics
+
 The following evaluation metrics are used:
 
-Accuracy
-Precision
-Recall
-Confusion Matrix
-Mean Absolute Error (MAE)
-Root Mean Squared Error (RMSE)
-Training and Validation Loss
-📁 Repository Structure
+- Accuracy
+- Precision
+- Recall
+- Confusion Matrix
+- Mean Absolute Error (MAE)
+- Root Mean Squared Error (RMSE)
+- Training and Validation Loss
+
+## 📁 Repository Structure
+
+text
 ANN-Lab-Experiments/
 │
 ├── Experiment-1-Digit-Recognition.ipynb
@@ -148,20 +175,27 @@ ANN-Lab-Experiments/
 ├── Experiment-5-Hyperparameter-Comparison.ipynb
 │
 └── README.md
+
+
 Note: Notebook filenames can be adjusted according to the actual files uploaded to the repository.
 
-🎓 Learning Outcomes
+## 🎓 Learning Outcomes
+
 After completing these experiments, I learned:
 
-How to build and train ANN models.
-How neural networks perform classification and regression.
-How to use different activation functions.
-How to evaluate ANN model performance.
-How hyperparameters affect model accuracy and loss.
-How to identify overfitting and underfitting.
-👨‍💻 Author
-Prashant Bajiya
+- How to build and train ANN models.
+- How neural networks perform classification and regression.
+- How to use different activation functions.
+- How to evaluate ANN model performance.
+- How hyperparameters affect model accuracy and loss.
+- How to identify overfitting and underfitting.
+
+## 👨‍💻 Author
+
+*Prashant Bajiya*
 
 B.Tech – Artificial Intelligence and Machine Learning
 
 VIT Bhopal University
+
+
